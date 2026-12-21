@@ -60,3 +60,7 @@
 2026-12-15T11:35:33.403017,REGN,action=SKIPPED,note=notional_too_small_for_1_share
 2026-12-15T11:35:33.403285,META,action=SKIPPED,note=notional_too_small_for_1_share
 2026-12-15T11:35:33.474219,longs=BMY|TGT|CRM|BA|LRCX|GILD|COP|NEE|WFC|GOOG,shorts=PANW|CSCO|DIS|IBM|REGN|META|CMCSA|MCD|VZ|RTX
+2026-12-21T22:10:57.832681,META,action=SKIPPED,note=notional_too_small_for_1_share
+2026-12-21T22:10:57.832986,MU,action=SKIPPED,note=notional_too_small_for_1_share
+2026-12-21T22:10:57.847306,REGN,action=SKIPPED,note=notional_too_small_for_1_share
+2026-12-21T22:10:57.878947,longs=PFE|ACN|CRM|LOW|LLY|HD|GILD|TGT|MRK|MCD,shorts=CSCO|PANW|IBM|META|MU|AVGO|REGN|VZ|GE|ORCL
